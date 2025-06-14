@@ -99,9 +99,46 @@ GET /openapi.do?serviceKey={API_KEY}&desc_kor=우유
 }
 ```
 
++ 영양정보 파싱 예시 코드 (Android Java):
+```
+// XML 응답에서 영양성분 추출 (일부)
+if ("AMT_NUM1".equals(tagName) && selectedNutritionInfo.contains("칼로리")) {
+    calories = parseToIntString(text) + " kcal";
+}
+if ("AMT_NUM2".equals(tagName) && selectedNutritionInfo.contains("탄수화물")) {
+    carbohydrates = parseToIntString(text) + " g";
+}
+// ... 이하 생략
+```
+
 ### [6.2 바코드 제품명 조회 API](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=C005)
 + 설명:
-바코드 번호로 제품명 및 주요 정보를 조회합니다.
+이 API는 바코드 번호를 입력받아 해당 제품의 제품명, 제조사, 바코드번호 등 주요 정보를 조회합니다. 해당 프로젝트에서는 바코드 스캔 기능(ML Kit 등 활용)을 통해 바코드 값을 읽어오고, 이를 API에 전달하여 제품명을 추출합니다.
+
++ 예시 요청:
+``` text
+GET /api/product?barcode=8801115111111
+```
++ 예시 응답:
+``` json
+{
+  "product_name": "서울우유",
+  "manufacturer": "서울우유협동조합",
+  "barcode": "8801115111111"
+}
+```
+
++ 바코드 스캔 및 제품명 추출 예시 코드(Android Java):
+``` java
+scanner.startScan()
+.addOnSuccessListener(barcode -> {
+    String rawValue = barcode.getRawValue();
+    if (rawValue != null) {
+        // 바코드 값으로 제품명 조회
+        executorService.execute(new FetchFoodRunnable(rawValue));
+    }
+});
+```
 
 ---
 
