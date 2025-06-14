@@ -51,8 +51,7 @@
 
 ### 4.2 설치 방법
 
-```
- bash
+```bash
 # 저장소 클론
 git clone https://github.com/Capstone-Team5/nutritutionApp.git
 ```
