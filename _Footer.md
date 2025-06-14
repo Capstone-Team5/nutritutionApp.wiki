@@ -66,8 +66,8 @@ git clone https://github.com/Capstone-Team5/nutritutionApp.git
 + Google Cloud Vision API : 이미지 내 텍스트(OCR) 추출
 + Google Text-to-Speech(TTS) : 음성 안내
 + 식품의약품안전처 공공데이터 Open API :
-++ 식품 영양 정보 API
-++ 바코드 제품명 API
+식품 영양 정보 API
+, 바코드 제품명 API
 
 ---
 
