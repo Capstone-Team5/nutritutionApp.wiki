@@ -51,10 +51,11 @@
 
 ### 4.2 설치 방법
 
-''' bash
+```
+ bash
 # 저장소 클론
 git clone https://github.com/Capstone-Team5/nutritutionApp.git
-'''
+```
 
 + ocr.json :
 앱 실행 시 바코드 스캔 작동을 위해 "../res/raw/"  디렉토리에 ocr.json 파일 삽입
