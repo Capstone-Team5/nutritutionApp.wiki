@@ -58,9 +58,10 @@
 |------------------|------------------------|  
 | <img src="https://github.com/user-attachments/assets/ff33cb47-da0a-4353-9e32-4eeed02ace31" width="300"/> | <img src="https://github.com/user-attachments/assets/711714ba-58ea-4312-b206-9601d9020bff" width="300"/> |  
 
-| 알레르기 유발 성분 강조 표시 |  
-|----------------------------|  
-| <img src="https://github.com/user-attachments/assets/7f5776b0-1f37-4f78-a4b4-40b9290d95a7" width="300"/> |  
+| 알레르기 유발 성분 강조 표시 | 점자 출력 |
+|------------------------------|-----------|
+| <img src="https://github.com/user-attachments/assets/7f5776b0-1f37-4f78-a4b4-40b9290d95a7" width="300"/> | <img src="https://github.com/user-attachments/assets/704c38e5-9e4d-467b-bf6c-03be17d5dc6d" width="300"/> |
+
 
 
 
