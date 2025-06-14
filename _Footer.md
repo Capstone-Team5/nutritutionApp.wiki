@@ -49,8 +49,14 @@
 | 음성 출력 | Android TTS API |
 
 ---
+## 4. API 상세 설명
 
-## 4. 결과물
+### [4.1 식품 영양 정보 조회 API](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=C005)
++  
+
+---
+
+## 5. 결과물
 
 **예시 화면** (추후 추가):
 
@@ -67,13 +73,13 @@
 
 ---
 
-## 5. 유즈케이스 다이어그램
+## 6. 유즈케이스 다이어그램
 
 이미지 추가
 
 ---
 
-## 6. 향후 발전 방향
+## 7. 향후 발전 방향
 
 - 실사용 점자향상모듈 연동 
 - QR코드 기반 제품도 추가
