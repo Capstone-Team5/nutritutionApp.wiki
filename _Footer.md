@@ -30,34 +30,60 @@
 
 ---
 
-## 3. 시스템 구조 및 구현 방식
+## 3. 시스템 구조
 
-### 3.1 시스템 흐름도
++ 시스템 흐름도
 
 1. 사용자가 스마트폰으로 식품의 바코드 스캔
 2. 바코드가 서버로 전송됨
 3. 서버에서 바코드 인식 및 OCR 처리
 4. 사용자 선택에 따라 결과가 점자, 음성, 시각적으로 출력됨
 
-### 3.2 기술 스택
+---
 
-| 구성 요소 | 사용 기술 |
-|-----------|------------|
-| 모바일 앱 | Android (Java) |
-| 바코드 인식 | Google OCR |
-| 점자 출력 | Arduino, 실시간 점자 모듈 |
-| 음성 출력 | Android TTS API |
+## 4. 설치 및 개발 환경
+
+### 4.1 개발 환경
+
++ 모바일 앱 : Android Studio(JAVA)
++ 하드웨어 : Arduino Uno, 실시간 점자모듈
++ 운영체제 : Android 10+
+
+### 4.2 설치 방법
+
+''' bash
+# 저장소 클론
+git clone https://github.com/Capstone-Team5/nutritutionApp.git
+'''
+
++ ocr.json :
+앱 실행 시 바코드 스캔 작동을 위해 "../res/raw/"  디렉토리에 ocr.json 파일 삽입
+---
+
+## 5. 사용 라이브러리 및 API
+
++ Google ML Kit -Barcode Scanning API : 바코드 인식
++ Google Cloud Vision API : 이미지 내 텍스트(OCR) 추출
++ Google Text-to-Speech(TTS) : 음성 안내
++ 식품의약품안전처 공공데이터 Open API :
+++ 식품 영양 정보 API
+++ 바코드 제품명 API
 
 ---
-## 4. API 상세 설명
 
-### [4.1 식품 영양 정보 조회 API](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=C005)
+## 6. API 상세 설명
+
+### [6.1 식품 영양 정보 조회 API](https://www.data.go.kr/data/15127578/openapi.do#/API%20%EB%AA%A9%EB%A1%9D/getFoodNtrCpntDbInq01)
 +  설명:
+식품명 또는 바코드로 영양성분(칼로리, 단백질, 지방, 탄수화물 등) 정보를 조회합니다.
+
+### [6.2 바코드 제품명 조회 API](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=C005)
++ 설명:
 바코드 번호로 제품명 및 주요 정보를 조회합니다.
 
 ---
 
-## 5. 결과물
+## 7. 결과물
 
 **예시 화면** (추후 추가):
 
@@ -74,13 +100,13 @@
 
 ---
 
-## 6. 유즈케이스 다이어그램
+## 8. 유즈케이스 다이어그램
 
 이미지 추가
 
 ---
 
-## 7. 향후 발전 방향
+## 9. 향후 발전 방향
 
 - 실사용 점자향상모듈 연동 
 - QR코드 기반 제품도 추가
