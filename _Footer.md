@@ -75,7 +75,29 @@ git clone https://github.com/Capstone-Team5/nutritutionApp.git
 
 ### [6.1 식품 영양 정보 조회 API](https://www.data.go.kr/data/15127578/openapi.do#/API%20%EB%AA%A9%EB%A1%9D/getFoodNtrCpntDbInq01)
 +  설명:
-식품명 또는 바코드로 영양성분(칼로리, 단백질, 지방, 탄수화물 등) 정보를 조회합니다.
+이 API는 식품명 또는 바코드를 입력받아 해당 식품의 영양성분(칼로리, 단백질, 지방, 탄수화물 등)을 조회할 수 있습니다.
+식품의약품안전처에서 제공하는 공식 REST API로, JSON과 XML 포맷을 모두 지원합니다.
+사용자는 원하는 영양성분을 선택하여 맞춤형 정보를 받을 수 있습니다.
+
++ 주요 특징:
+무료로 제공되며, 개발계정 기준 일 10,000회 트래픽이 허용됩니다.
+
++ 예시 요청:
+``` text
+GET /openapi.do?serviceKey={API_KEY}&desc_kor=우유
+```
+
++ 예시 응답:
+``` json
+{
+  "desc_kor": "우유",
+  "NUTR_CONT1": "66",   // 칼로리(kcal)
+  "NUTR_CONT2": "3.3",  // 탄수화물(g)
+  "NUTR_CONT3": "3.7",  // 단백질(g)
+  "NUTR_CONT4": "3.6",  // 지방(g)
+  ...
+}
+```
 
 ### [6.2 바코드 제품명 조회 API](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=C005)
 + 설명:
