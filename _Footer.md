@@ -52,7 +52,8 @@
 ## 4. API 상세 설명
 
 ### [4.1 식품 영양 정보 조회 API](https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=C005)
-+  
++  설명:
+바코드 번호로 제품명 및 주요 정보를 조회합니다.
 
 ---
 
